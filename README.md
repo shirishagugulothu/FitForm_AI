@@ -2,6 +2,9 @@
 
 A computer vision project that tracks gym exercises using webcam and provides real-time feedback on form.
 
+## output video
+https://github.com/user-attachments/assets/39b33d2c-5df0-4edd-8748-77c35136c992
+
 ## What It Does
 
 - Tracks 3 exercises: Squats, Push-ups, Lunges
@@ -219,6 +222,6 @@ fitform-ai/
 - Pandas: Data handling
 - Plotly: Charts
 
-## Credits
 
-Uses Google MediaPipe for pose estimation and Streamlit for web interface.
+
+
