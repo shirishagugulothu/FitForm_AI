@@ -3,7 +3,17 @@
 A computer vision project that tracks gym exercises using webcam and provides real-time feedback on form.
 
 ## output video
+## Push Ups
 https://github.com/user-attachments/assets/39b33d2c-5df0-4edd-8748-77c35136c992
+
+## Squats
+
+https://github.com/user-attachments/assets/cc50054a-34b1-4ae6-9835-022161d829a4
+
+## Lunges
+
+https://github.com/user-attachments/assets/0e4d4dd6-ba46-4881-a5ba-b556793a3345
+
 
 ## What It Does
 
